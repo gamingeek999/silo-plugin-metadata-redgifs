@@ -1,0 +1,40 @@
+{
+  "plugin_id": "local.redgifs",
+  "version": "0.1.0",
+  "checksum": "__CHECKSUM__",
+  "silo_api_version": "v1",
+  "presentation": {
+    "display_name": "RedGifs Metadata",
+    "summary": "Identifies RedGifs clips by the ID in the file name.",
+    "description_markdown": "Title, description, date, tags, creator and picture from RedGifs. Finds a clip by the ID in the file name (`HappySampleOtter.mp4`, `Title [happysampleotter].mp4`). No account or key is needed.",
+    "setup_markdown": "Turn it on in the library's movie provider chain, and turn TMDB, TVDB and other general providers off there: if one of them returns anything, Silo ignores this plugin's results. For a file without an ID, use Match on the item and paste the clip's redgifs.com link, or search for `redgifs` and a few words.",
+    "source_url": "https://github.com/gamingeek999/silo-plugin-metadata-redgifs",
+    "publisher_name": "gamingeek999",
+    "publisher_url": "https://github.com/gamingeek999"
+  },
+  "supported_platforms": [
+    {
+      "os": "linux",
+      "arch": "amd64"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64"
+    }
+  ],
+  "capabilities": [
+    {
+      "type": "metadata_provider.v1",
+      "id": "redgifs",
+      "display_name": "RedGifs Metadata",
+      "description": "Title, description, date, tags, creator and picture from RedGifs, by the clip's ID in the file name.",
+      "metadata": {
+        "default_priority": {
+          "movie": 3
+        },
+        "default_enabled": false
+      }
+    }
+  ],
+  "global_config_schema": []
+}
