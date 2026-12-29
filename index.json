@@ -3,11 +3,11 @@
     {
       "binaries": {
         "linux/amd64": {
-          "checksum": "519363919a2f23934c92c12a3bf4e8e456585b25407b618aa1d922ac51d18c13",
+          "checksum": "edb060bf3bdb0322ec072abcc04d6644b7034c7cb1ce6c3fac272afb7ea1e898",
           "url": "https://github.com/gamingeek999/silo-plugin-metadata-redgifs/releases/download/v0.1.0/silo-plugin-metadata-redgifs-linux-amd64"
         },
         "linux/arm64": {
-          "checksum": "b8799494f39e6a9565b45a0f67d5caf050b836f8d46946074bfc3b5d4657503b",
+          "checksum": "982e04002aef360e91ba22f881833d766386803f18f8c6b259f917f22b1e7206",
           "url": "https://github.com/gamingeek999/silo-plugin-metadata-redgifs/releases/download/v0.1.0/silo-plugin-metadata-redgifs-linux-arm64"
         }
       },
